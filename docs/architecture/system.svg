@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="SCAR architecture: sense, perceive, decide, act">
+<title>SCAR architecture: sense, perceive, decide, act</title><style>
+  .t{font:600 13px Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#16181d}
+  .tc{font:600 12.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;fill:#16181d}
+  .s{font:400 11px Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#545a66}
+  .sm{font:400 10.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;fill:#545a66}
+  .el{font:400 10.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;fill:#16181d;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+  .elb{font:600 10.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;fill:#1f4fd1;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+  .rl{font:600 10.5px Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;letter-spacing:.09em;fill:#3b404b}
+  .rs{font:400 10.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;fill:#7a7f8c}
+  .sub{font:600 13px Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#16181d}
+  .big{font:600 14px 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;fill:#16181d}
+  .note{font:400 11.5px Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#2d313a}
+  .noteb{font:600 11.5px Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#1f4fd1}
+</style><defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#16181d"/></marker>
+  <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#7a7f8c"/></marker>
+  <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#1f4fd1"/></marker>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#c9ccd3" stroke-width="2"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="20" width="250" height="430" rx="10" fill="#f1f1ec"/>
+<text x="38" y="48" style="font:700 13px Inter,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;fill:#5d6170">1  SENSE</text>
+<rect x="278" y="20" width="254" height="430" rx="10" fill="#e9f2ea"/>
+<text x="296" y="48" style="font:700 13px Inter,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;fill:#2f6b43">2  PERCEIVE</text>
+<rect x="560" y="20" width="262" height="430" rx="10" fill="#e6edfd"/>
+<text x="578" y="48" style="font:700 13px Inter,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;fill:#1f4fd1">3  DECIDE</text>
+<rect x="850" y="20" width="330" height="430" rx="10" fill="#f8efe0"/>
+<text x="868" y="48" style="font:700 13px Inter,'Segoe UI',Arial,sans-serif;letter-spacing:.12em;fill:#9a5b12">4  ACT</text>
+<line x1="1006" y1="98" x2="1006" y2="350" stroke="#16181d" stroke-width="1.2"/>
+<path d="M1001,227 L1003.5,227" fill="none" stroke="#fff" stroke-width="6"/><path d="M996,227 L1006,227" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M1011,98 L1013.5,98" fill="none" stroke="#fff" stroke-width="6"/><path d="M1006,98 L1016,98" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M1011,161 L1013.5,161" fill="none" stroke="#fff" stroke-width="6"/><path d="M1006,161 L1016,161" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M1011,224 L1013.5,224" fill="none" stroke="#fff" stroke-width="6"/><path d="M1006,224 L1016,224" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M1011,287 L1013.5,287" fill="none" stroke="#fff" stroke-width="6"/><path d="M1006,287 L1016,287" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M1011,350 L1013.5,350" fill="none" stroke="#fff" stroke-width="6"/><path d="M1006,350 L1016,350" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M259,101 L272,101 L272,257 L289,257" fill="none" stroke="#fff" stroke-width="6"/><path d="M254,101 L272,101 L272,257 L294,257" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M277,101 L289,101" fill="none" stroke="#fff" stroke-width="6"/><path d="M272,101 L294,101" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M277,179 L289,179" fill="none" stroke="#fff" stroke-width="6"/><path d="M272,179 L294,179" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M511,101 L571,101" fill="none" stroke="#fff" stroke-width="6"/><path d="M506,101 L576,101" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M511,179 L571,179" fill="none" stroke="#fff" stroke-width="6"/><path d="M506,179 L576,179" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M511,257 L571,257" fill="none" stroke="#fff" stroke-width="6"/><path d="M506,257 L576,257" fill="none" stroke="#16181d" stroke-width="1.2" marker-end="url(#ah)" stroke-linejoin="round"/>
+<path d="M801,150 L861,150" fill="none" stroke="#fff" stroke-width="6"/><path d="M796,150 L866,150" fill="none" stroke="#1f4fd1" stroke-width="1.5" marker-end="url(#ahb)" stroke-linejoin="round"/>
+<line x1="254" y1="205" x2="264" y2="205" stroke="#7a7f8c" stroke-width="1.2"/>
+<line x1="254" y1="279" x2="264" y2="279" stroke="#7a7f8c" stroke-width="1.2"/>
+<line x1="254" y1="353" x2="264" y2="353" stroke="#7a7f8c" stroke-width="1.2"/>
+<line x1="264" y1="205" x2="264" y2="420" stroke="#7a7f8c" stroke-width="1.2"/>
+<path d="M269,420 L931,420 L931,387" fill="none" stroke="#fff" stroke-width="6"/><path d="M264,420 L931,420 L931,382" fill="none" stroke="#7a7f8c" stroke-width="1.2" stroke-dasharray="5 3.5" marker-end="url(#ahg)" stroke-linejoin="round"/>
+<path d="M861,300 L831,300 L831,330 L801,330" fill="none" stroke="#fff" stroke-width="6"/><path d="M866,300 L831,300 L831,330 L796,330" fill="none" stroke="#1f4fd1" stroke-width="1.5" marker-end="url(#ahb)" stroke-linejoin="round"/>
+<rect x="36" y="72" width="218" height="58" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(48,89)" fill="none" stroke="#5d6170" stroke-width="1.6"><rect x="1" y="6" width="22" height="12" rx="3"/><circle cx="8" cy="12" r="3"/><circle cx="17" cy="12" r="3"/></g>
+<text class="t" x="82" y="99">RGB-D camera</text>
+<text class="s" x="82" y="114">RealSense D435i</text>
+<rect x="36" y="176" width="218" height="58" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(48,193)" fill="none" stroke="#5d6170" stroke-width="1.6" stroke-linecap="round"><path d="M6 18 L6 3 M6 18 L21 18 M6 18 L16 9"/><path d="M3 6 L6 3 L9 6 M18 15 L21 18 L18 21"/></g>
+<text class="t" x="82" y="203">IMU</text>
+<text class="s" x="82" y="218">roll · pitch · yaw</text>
+<rect x="36" y="250" width="218" height="58" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(48,267)" fill="none" stroke="#5d6170" stroke-width="1.6" stroke-linecap="round"><path d="M12 2 L12 13 M8 9 L12 13 L16 9"/><rect x="3" y="16" width="18" height="5" rx="1"/></g>
+<text class="t" x="82" y="277">Load cell × 2</text>
+<text class="s" x="82" y="292">pad contact force</text>
+<rect x="36" y="324" width="218" height="58" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(48,341)" fill="none" stroke="#5d6170" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5 L12 21.5 M2.5 12 L21.5 12"/><circle cx="12" cy="12" r="2.5" fill="#5d6170"/></g>
+<text class="t" x="82" y="351">Wheel load × 4</text>
+<text class="s" x="82" y="366">Dynamixel Present Load</text>
+<rect x="294" y="72" width="212" height="58" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(306,89)" fill="none" stroke="#2f6b43" stroke-width="1.6"><path d="M1 12 Q12 2 23 12 Q12 22 1 12 Z"/><circle cx="12" cy="12" r="3.5"/></g>
+<text class="t" x="340" y="99">Stair detection</text>
+<text class="s" x="340" y="114">YOLOv8 · TensorRT</text>
+<rect x="294" y="150" width="212" height="58" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(306,167)" fill="none" stroke="#2f6b43" stroke-width="1.6"><circle cx="12" cy="6" r="3.5"/><path d="M5 22 Q5 12 12 12 Q19 12 19 22"/></g>
+<text class="t" x="340" y="177">Person detection</text>
+<text class="s" x="340" y="192">stop if ≤ 3 m</text>
+<rect x="294" y="228" width="212" height="58" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(306,245)" fill="#2f6b43"><circle cx="4" cy="15" r="1.6"/><circle cx="8" cy="10" r="1.6"/><circle cx="13" cy="7" r="1.6"/><circle cx="18" cy="11" r="1.6"/><circle cx="20" cy="17" r="1.6"/><circle cx="11" cy="15" r="1.6"/><circle cx="15" cy="18" r="1.6"/><circle cx="7" cy="19" r="1.6"/><circle cx="12" cy="11" r="1.6"/></g>
+<text class="t" x="340" y="255">Point cloud → Nav2</text>
+<text class="s" x="340" y="270">SLAM · EKF</text>
+<rect x="576" y="72" width="220" height="296" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<text class="t" x="686" y="98" text-anchor="middle">State machine</text><text class="sm" x="686" y="114" text-anchor="middle">scar_state_manager</text>
+<circle cx="686" cy="220" r="62" fill="none" stroke="#1f4fd1" stroke-width="1.4" stroke-dasharray="3 4"/>
+<circle cx="686" cy="158" r="11" fill="#1f4fd1"/><text x="686" y="162" text-anchor="middle" style="font:700 11px Inter,Arial,sans-serif;fill:#fff">1</text>
+<text class="s" x="686" y="138" text-anchor="middle">Search</text>
+<circle cx="739.6935750346352" cy="189" r="11" fill="#1f4fd1"/><text x="739.6935750346352" y="193" text-anchor="middle" style="font:700 11px Inter,Arial,sans-serif;fill:#fff">2</text>
+<text class="s" x="760.4781847254617" y="181" text-anchor="start">Align</text>
+<circle cx="739.6935750346352" cy="251" r="11" fill="#1f4fd1"/><text x="739.6935750346352" y="255" text-anchor="middle" style="font:700 11px Inter,Arial,sans-serif;fill:#fff">3</text>
+<text class="s" x="760.4781847254617" y="267" text-anchor="start">Climb</text>
+<circle cx="686" cy="282" r="11" fill="#1f4fd1"/><text x="686" y="286" text-anchor="middle" style="font:700 11px Inter,Arial,sans-serif;fill:#fff">4</text>
+<text class="s" x="686" y="310" text-anchor="middle">Steer</text>
+<circle cx="632.3064249653648" cy="251.00000000000003" r="11" fill="#1f4fd1"/><text x="632.3064249653648" y="255.00000000000003" text-anchor="middle" style="font:700 11px Inter,Arial,sans-serif;fill:#fff">5</text>
+<text class="s" x="611.5218152745383" y="267" text-anchor="end">Press</text>
+<circle cx="632.3064249653648" cy="189" r="11" fill="#1f4fd1"/><text x="632.3064249653648" y="193" text-anchor="middle" style="font:700 11px Inter,Arial,sans-serif;fill:#fff">6</text>
+<text class="s" x="611.5218152745383" y="181" text-anchor="end">Sweep</text>
+<text x="686" y="218" text-anchor="middle" style="font:700 20px Inter,Arial,sans-serif;fill:#16181d">50 ms</text><text class="s" x="686" y="235" text-anchor="middle">18 states</text>
+<rect x="590" y="318" width="192" height="36" rx="4" fill="#fbeae6"/><text x="686" y="333" text-anchor="middle" style="font:600 11px Inter,Arial,sans-serif;fill:#c2412d">override every tick</text><text x="686" y="347" text-anchor="middle" style="font:400 10.5px Inter,Arial,sans-serif;fill:#c2412d">tilt &gt; 35° · overload · person</text>
+<rect x="866" y="72" width="130" height="310" rx="3" fill="#fff" stroke="#1f4fd1" stroke-width="1.6"/><path d="M866,84 L866,75 Q866,72 869,72 L878,72 Z" fill="#1f4fd1"/>
+<g transform="translate(919,150)" fill="none" stroke="#9a5b12" stroke-width="1.6"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></g>
+<text class="t" x="931" y="200" text-anchor="middle">OpenCR</text><text class="s" x="931" y="216" text-anchor="middle">micro-ROS</text><text x="931" y="250" text-anchor="middle" style="font:700 20px Inter,Arial,sans-serif;fill:#16181d">10 ms</text><text class="s" x="931" y="266" text-anchor="middle">control loop</text>
+<rect x="1016" y="72" width="150" height="52" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(1028,86)" fill="none" stroke="#9a5b12" stroke-width="1.6"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 12 L22 12"/><circle cx="9" cy="12" r="2.5"/></g>
+<text class="t" x="1062" y="96">Drive × 4</text>
+<text class="s" x="1062" y="111">MX-106</text>
+<rect x="1016" y="135" width="150" height="52" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(1028,149)" fill="none" stroke="#9a5b12" stroke-width="1.6"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 12 L22 12"/><circle cx="9" cy="12" r="2.5"/></g>
+<text class="t" x="1062" y="159">Steer × 2 · slide</text>
+<text class="s" x="1062" y="174">MX-64</text>
+<rect x="1016" y="198" width="150" height="52" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(1028,212)" fill="none" stroke="#9a5b12" stroke-width="1.6"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 12 L22 12"/><circle cx="9" cy="12" r="2.5"/></g>
+<text class="t" x="1062" y="222">Brush × 2</text>
+<text class="s" x="1062" y="237">XL430</text>
+<rect x="1016" y="261" width="150" height="52" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(1028,275)" fill="none" stroke="#9a5b12" stroke-width="1.6"><rect x="2" y="8" width="12" height="8" rx="1.5"/><path d="M14 12 L22 12 M22 8 L22 16"/></g>
+<text class="t" x="1062" y="285">Linear act. × 2</text>
+<text class="s" x="1062" y="300">H-bridge PWM</text>
+<rect x="1016" y="324" width="150" height="52" rx="3" fill="#fff" stroke="#16181d" stroke-width="1.1"/>
+<g transform="translate(1028,338)" fill="none" stroke="#9a5b12" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 12 Q12 4 17 5 M12 12 Q19 15 16 19 M12 12 Q5 16 4 11"/></g>
+<text class="t" x="1062" y="348">Suction fan</text>
+<text class="s" x="1062" y="363">F60 BLDC</text>
+<rect x="278" y="470" width="544" height="34" rx="6" fill="#16181d"/><text x="550" y="492" text-anchor="middle" style="font:600 12px Inter,Arial,sans-serif;fill:#fff">Jetson AGX Xavier · ROS 2 Foxy · TensorRT</text>
+<rect x="850" y="470" width="330" height="34" rx="6" fill="#1f4fd1"/><text x="1015" y="492" text-anchor="middle" style="font:600 12px Inter,Arial,sans-serif;fill:#fff">OpenCR 1.0 · micro-ROS firmware</text>
+<text class="sm" x="836" y="526" text-anchor="middle">USB · XRCE-DDS</text><path d="M822 487 L850 487" stroke="#16181d" stroke-width="1.2"/>
+<text x="20" y="492" style="font:600 11px Inter,Arial,sans-serif;letter-spacing:.1em;fill:#7a7f8c">RUNS ON</text>
+<text class="el" x="541" y="93" text-anchor="middle">yaw error</text>
+<text class="el" x="541" y="171" text-anchor="middle">person</text>
+<text class="el" x="541" y="249" text-anchor="middle">cmd_vel</text>
+<text class="elb" x="831" y="140" text-anchor="middle">ScarCmd</text>
+<text class="sm" x="831" y="166" text-anchor="middle">20 Hz</text>
+<text class="elb" x="831" y="290" text-anchor="middle">ScarStatus</text>
+<text class="sm" x="831" y="346" text-anchor="middle">100 Hz</text>
+<text class="sm" x="600" y="414" text-anchor="middle">IMU · load cells · wheel loads are sampled by OpenCR and reported up in ScarStatus</text>
+</svg>

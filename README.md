@@ -1,5 +1,31 @@
 # 🤖 SCAR (Stair-Cleaning Autonomous Robot)
-> **비정형 계단 환경 대응 실시간 인식 및 자율 판단·제어 기반 인공지능 계단 청소 로봇**  
+> **비정형 계단 환경 대응 실시간 인식 및 자율 판단·제어 기반 인공지능 계단 청소 로봇**
+
+<p align="center"><img src="docs/architecture/hero.png" width="100%" alt="계단 앞의 SCAR"></p>
+
+| 93.3 % | 70.8 % | 우수상 |
+|:---:|:---:|:---:|
+| 17 cm 단차 등반 성공률 | 바퀴 지름 대비 넘는 단차 (17 / 24 cm) | 제26회 한국지능로봇경진대회 |
+
+## System Architecture
+
+<p align="center"><img src="docs/architecture/system.svg" width="100%" alt="SCAR system architecture"></p>
+
+<sub><b>Figure 1.</b> 인식 노드는 측정값만 보내고, 판단은 상태 머신 한 곳에서 50 ms마다 한다. OpenCR 펌웨어는 10 ms마다 센서를 읽고 모터를 돌리며, 두 컴퓨터는 메시지 두 개(<code>ScarCmd</code> / <code>ScarStatus</code>)로만 연결된다. 파란 모서리는 본인 구현.</sub>
+
+<p align="center"><img src="docs/architecture/cycle.svg" width="100%" alt="one stair cycle"></p>
+
+<sub><b>Figure 2.</b> 한 계단을 처리하는 순서. 등반은 시간이 아니라 바퀴 부하가 올랐다가 떨어지는 것으로, 밀착은 로드셀 값으로 판정한다.</sub>
+
+<table>
+<tr>
+<td width="42%"><img src="docs/architecture/yolo_stair.png" alt="YOLOv8 stair detection"><br><sub><b>(a)</b> YOLOv8 → TensorRT, Jetson에서 계단 실시간 검출 후 모서리 직선으로 방향 정렬</sub></td>
+<td width="58%"><img src="docs/architecture/loadcell_press.png" alt="load cell placement"><br><sub><b>(b)</b> 청소 패드 양쪽 로드셀 — 패드를 내리다 두 값이 기준을 넘으면 밀착</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="docs/architecture/loadcell_filter.png" alt="mean vs median filter"><br><sub><b>(c)</b> 평균 판정은 이상치 하나에 끌려가 접촉 없이도 밀착으로 판정(왼쪽) → 4샘플 중 가운데 2개만 평균하는 판정으로 바꿔 제거(오른쪽)</sub></td>
+</tr>
+</table>
 
 ---
 
